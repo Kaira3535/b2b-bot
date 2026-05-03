@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>B2B Kontrol</title>
+</head>
+<body>
+
+<h2>KONTROL ET</h2>
+
+<form method="post">
+    SMS Kod (gerekirse): <input type="text" name="sms">
+    <button type="submit">Kontrol Et</button>
+</form>
+
+{% if result %}
+<h3>Sonuç:</h3>
+<ul>
+{% for r in result %}
+<li>{{ r }}</li>
+{% endfor %}
+</ul>
+{% endif %}
+
+</body>
+</html>
